@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>CampusMarket</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header>
+            <a href="index.html">CampusMarket</a>
+            <nav aria-label="Categories">
+                <ul>
+                    <li><a href="#listings">All</a></li>
+                    <li><a href="#listings">Books</a></li>
+                    <li><a href="#listings">Electronics</a></li>
+                    <li><a href="#listings">Clothing</a></li>
+                    <li><a href="#listings">Furniture</a></li>
+                    <li><a href="#listings">Toys</a></li>
+                    <li><a href="#listings">School supplies</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Listings on campus</h1>
+            <ul id="listings" class="listing-grid">
+                <li>
+                    <article class="listing-card">
+                        <img
+                            src="images/webdev_book.jpg"
+                            alt="Web development book in good condition"
+                        />
+                        <h2>
+                            <a href="listing.html">Early Transcendentals</a>
+                        </h2>
+                        <p class="price">120.000 VND</p>
+                        <p class="seller">Seller: Duy</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="listing-card">
+                        <img src="images/ipad.jpg" alt="Tablet 99% new" />
+                        <h2>
+                            <a href="listing.html">Early Transcendentals</a>
+                        </h2>
+                        <p class="price">4.999.000 VND</p>
+                        <p class="seller">Seller: Minh</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="listing-card">
+                        <img src="images/tshirt.jpg" alt="All new T-shirt" />
+                        <h2>
+                            <a href="listing.html">Something</a>
+                        </h2>
+                        <p class="price">150.000 VND</p>
+                        <p class="seller">Seller:Quang</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="listing-card">
+                        <img
+                            src="images/fold-table.jpg"
+                            alt="Foldable brown table"
+                        />
+                        <h2>
+                            <a href="listing.html">Something</a>
+                        </h2>
+                        <p class="price">350.000 VND</p>
+                        <p class="seller">Seller: Dung</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="listing-card">
+                        <img
+                            src="images/rubik-speedcube.jpg"
+                            alt="MoYu WeiLong 3x3x3 56mm Magnetic"
+                        />
+                        <h2>
+                            <a href="listing.html">Something</a>
+                        </h2>
+                        <p class="price">399.000 VND</p>
+                        <p class="seller">Seller: Duy</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="listing-card">
+                        <img
+                            src="images/10-pen-box.jpg"
+                            alt="Box of 10 blue ball points pens"
+                        />
+                        <h2>
+                            <a href="listing.html">Something</a>
+                        </h2>
+                        <p class="price">80.000 VND</p>
+                        <p class="seller">Seller: Mai</p>
+                    </article>
+                </li>
+            </ul>
+
+            <h2>Post a listing</h2>
+            <form action="/api/listings" method="post"></form>
+        </main>
+
+        <footer>
+            <p>CampusMarket &copy; 2026</p>
+        </footer>
+    </body>
+</html>
